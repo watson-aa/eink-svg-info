@@ -1,0 +1,4 @@
+coffee:
+  gcloud_api_key: secure_api_key
+  gcloud_api_json: gcloud_api.json
+  gcloud_api_email: eink-svg-info@eink-svg-info.iam.gserviceaccount.com
